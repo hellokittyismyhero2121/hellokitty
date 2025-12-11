@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Safe FNAF Office Night</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-container">
+    <header id="top-bar">
+      <div id="night-display">Night 1</div>
+      <div id="time-display">12:00 AM</div>
+      <div id="power-display">Power: 100%</div>
+    </header>
+
+    <div id="state-overlay" class="hidden">
+      <div id="state-text"></div>
+      <button id="restart-button" class="hidden">Play Again</button>
+    </div>
+
+    <main id="main-layout">
+      <section id="office">
+        <h2>Office</h2>
+        <div id="office-description">
+          You are in a quiet security office. Two doors lead to the Left Hall and Right Hall.
+        </div>
+
+        <div id="door-controls">
+          <div class="door-control">
+            <div class="door-label">Left Door</div>
+            <button id="left-door-button" class="door-button">Close</button>
+            <div id="left-door-status" class="door-status open">Status: Open</div>
+          </div>
+          <div class="door-control">
+            <div class="door-label">Right Door</div>
+            <button id="right-door-button" class="door-button">Close</button>
+            <div id="right-door-status" class="door-status open">Status: Open</div>
+          </div>
+        </div>
+
+        <div id="office-log-title">Office Log</div>
+        <div id="office-log"></div>
+      </section>
+
+      <section id="cameras">
+        <h2>Cameras</h2>
+        <div id="camera-grid">
+          <button class="cam-button" data-cam="ShowStage">CAM 1A - Show Stage</button>
+          <button class="cam-button" data-cam="DiningArea">CAM 1B - Dining Area</button>
+          <button class="cam-button" data-cam="Backstage">CAM 1C - Backstage</button>
+          <button class="cam-button" data-cam="WestHall">CAM 2A - West Hall</button>
+          <button class="cam-button" data-cam="WestCorner">CAM 2B - West Hall Corner</button>
+          <button class="cam-button" data-cam="EastHall">CAM 3A - East Hall</button>
+          <button class="cam-button" data-cam="EastCorner">CAM 3B - East Hall Corner</button>
+          <button class="cam-button" data-cam="SupplyCloset">CAM 5 - Supply Closet</button>
+          <button class="cam-button" data-cam="Kitchen">CAM 6 - Kitchen</button>
+        </div>
+
+        <div id="cam-view">
+          <div id="cam-label">CAM 1A - Show Stage</div>
+          <div id="cam-description">
+            Static stage with three inactive animatronics. Everything is calm.
+          </div>
+          <div id="cam-animatronics"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="footer">
+      <div id="instructions">
+        - Watch cameras to track animatronics.<br />
+        - Doors and cameras drain power.<br />
+        - Survive from 12 AM to 6 AM.<br />
+        - No jumpscares. If an animatronic reaches your office while its door is open, you calmly see "Game Over".
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
